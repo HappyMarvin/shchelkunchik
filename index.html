@@ -119,6 +119,13 @@ h3{ font-size:clamp(30px, 7vw, 40px); }
 .photo-frame img{ width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:50% 38%; border-radius:4px; box-shadow:0 30px 60px -30px rgba(0,0,0,.7); }
 .size-tag{ position:absolute; left:12px; bottom:12px; background:var(--paper); color:var(--ink); padding:9px 12px 8px; border-radius:3px; font-size:13.5px; line-height:1.3; box-shadow:0 8px 24px rgba(0,0,0,.35); }
 .size-tag b{ font-weight:700; }
+.hero-set{ position:absolute; right:10px; top:10px; width:34%; max-width:170px; display:block; text-decoration:none; color:var(--ink); background:var(--paper); padding:5px 5px 7px; border-radius:4px; box-shadow:0 14px 30px rgba(0,0,0,.45); transform:rotate(2deg); transition:transform .2s; }
+.hero-set:hover, .hero-set:focus-visible{ transform:rotate(0deg) scale(1.03); }
+.photo-frame .hero-set img{ width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:2px; box-shadow:none; display:block; }
+.hero-set span{ display:block; font-size:12px; line-height:1.25; padding:6px 2px 0; text-align:center; font-weight:600; }
+#set{ scroll-margin-top:80px; }
+@media (prefers-reduced-motion: reduce){ .hero-set{ transition:none; } }
+
 .ruler{ display:block; width:132px; height:11px; margin-bottom:6px;
   background:
     linear-gradient(var(--ink),var(--ink)) left bottom/100% 1px no-repeat,
@@ -549,7 +556,7 @@ h3{ font-size:clamp(30px, 7vw, 40px); }
       <span class="kicker">Новогодние подарки для компаний</span>
       <h1 id="h1">Щелкунчик <em>в&nbsp;скорлупке</em>
         <span class="h1-sub">Подарок ручной работы для клиентов и&nbsp;команды к&nbsp;Новому году</span></h1>
-      <p class="lead">Фигурка из полимерной глины в половинке настоящего грецкого ореха. Вешается на ёлку. Коробочку запечатываем сургучом — с&nbsp;вашим логотипом.</p>
+      <p class="lead">Фигурка из полимерной глины в половинке настоящего грецкого ореха. Вешается на ёлку. Коробочку запечатываем сургучом — с&nbsp;вашим логотипом. Есть и набор «Щелкунчик и&nbsp;Мышиный король».</p>
       <div class="hero__actions">
         <a class="btn btn--wax" href="#order">Как заказать</a>
         <a class="btn btn--line" href="#prices">Цены от&nbsp;5&nbsp;штук</a>
@@ -568,6 +575,7 @@ h3{ font-size:clamp(30px, 7vw, 40px); }
              width="1200" height="1600" fetchpriority="high"
              alt="Щелкунчик в красном мундире внутри золотистой половинки грецкого ореха висит на серебристой петельке у еловой ветки">
         <figcaption class="size-tag"><span class="ruler" aria-hidden="true"></span><b>≈&nbsp;3,5–4&nbsp;см</b> — как грецкий орех</figcaption>
+        <a class="hero-set" href="#set"><img src="assets/img/p2-box-hands.jpg" width="600" height="800" alt="Набор «Щелкунчик и Мышиный король» в крафтовой коробке с окошком"><span>Есть набор с&nbsp;Мышиным королём</span></a>
       </figure>
     </div>
 
@@ -593,15 +601,15 @@ h3{ font-size:clamp(30px, 7vw, 40px); }
   <div class="car" data-carousel aria-roledescription="карусель" aria-label="Фото Щелкунчика и набора" role="region">
     <ul class="car__track" tabindex="0">
       <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/nutcracker-tree.jpg" width="750" height="1000" loading="lazy" alt="Щелкунчик в скорлупке висит на ветке ёлки среди огоньков и шаров"></div><figcaption>На ёлке, на мягкой петельке.</figcaption></figure></li>
+      <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/set-box-tree.jpg" width="750" height="1000" loading="lazy" alt="Набор в крафтовой коробке с окошком и красной лентой: Мышиный король и Щелкунчик"></div><figcaption>Набор: коробка с окошком и красной лентой.</figcaption></figure></li>
       <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/nutcracker-palm-size.jpg" width="750" height="1000" loading="lazy" alt="Щелкунчик на ладони, подписи: высота около 3,5–4 см, ширина около 3–3,5 см"></div><figcaption>На ладони. Высота <span class="nw">3,5–4&nbsp;см</span>, ширина <span class="nw">3–3,5&nbsp;см</span>.</figcaption></figure></li>
+      <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/seal-box-nutcracker.jpg" width="750" height="1000" loading="lazy" alt="Крафтовая коробочка, перевязанная джутом, с красным сургучом, рядом Щелкунчик"></div><figcaption>Крафтовая коробочка под красным сургучом.</figcaption></figure></li>
+      <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/set-both-tree.jpg" width="750" height="1000" loading="lazy" alt="Щелкунчик и Мышиный король висят рядом на ёлке"></div><figcaption>Щелкунчик и Мышиный король на ёлке.</figcaption></figure></li>
       <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/nutcracker-hand-loop.jpg" width="750" height="1000" loading="lazy" alt="Рука держит Щелкунчика за серебристую петельку у ёлки"></div><figcaption>Вешается на ёлку за петельку.</figcaption></figure></li>
       <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/nutcracker-walnuts.jpg" width="750" height="1000" loading="lazy" alt="Щелкунчик лежит на тёмном столе рядом с грецкими орехами того же размера"></div><figcaption>Размером с грецкий орех.</figcaption></figure></li>
       <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/nutcracker-front-back.jpg" width="750" height="1000" loading="lazy" alt="Лицевая сторона с Щелкунчиком и оборотная сторона — золотистая скорлупа ореха"></div><figcaption>Спереди — Щелкунчик, сзади — скорлупа с&nbsp;золотистой отделкой.</figcaption></figure></li>
-      <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/seal-box-nutcracker.jpg" width="750" height="1000" loading="lazy" alt="Крафтовая коробочка, перевязанная джутом, с красным сургучом, рядом Щелкунчик"></div><figcaption>Крафтовая коробочка под красным сургучом.</figcaption></figure></li>
       <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/sealing-by-hand.jpg" width="750" height="1000" loading="lazy" alt="Рука ставит печать на горячий сургуч на коробочке"></div><figcaption>Каждую коробочку запечатываем вручную.</figcaption></figure></li>
       <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/live-seal-box-wax.jpg" width="750" height="1000" loading="lazy" alt="Живое фото: крафтовая коробочка с красным сургучом и сургучница с ложечкой"><span class="live">Живое фото</span></div><figcaption>Коробочка, джут и сургуч — без обработки.</figcaption></figure></li>
-      <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/set-box-tree.jpg" width="750" height="1000" loading="lazy" alt="Набор в крафтовой коробке с окошком и красной лентой: Мышиный король и Щелкунчик"></div><figcaption>Набор: коробка с окошком и красной лентой.</figcaption></figure></li>
-      <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/set-both-tree.jpg" width="750" height="1000" loading="lazy" alt="Щелкунчик и Мышиный король висят рядом на ёлке"></div><figcaption>Щелкунчик и Мышиный король на ёлке.</figcaption></figure></li>
       <li class="g-slide"><figure style="margin:0"><div class="frame"><img src="assets/img/set-both-hand.jpg" width="750" height="1000" loading="lazy" alt="Рука держит обе игрушки за петельки"></div><figcaption>Два героя одной сказки.</figcaption></figure></li>
     </ul>
     <div class="wrap car__ctrl">
@@ -661,7 +669,7 @@ h3{ font-size:clamp(30px, 7vw, 40px); }
       </div>
     </article>
 
-    <article class="gift gift--set dark" aria-labelledby="g2-h">
+    <article class="gift gift--set dark" id="set" aria-labelledby="g2-h">
       <div class="gift__media">
         <div class="car mc" data-carousel aria-roledescription="карусель" aria-label="Фото: набор «Щелкунчик и Мышиный король»" role="region">
           <ul class="car__track" tabindex="0">
